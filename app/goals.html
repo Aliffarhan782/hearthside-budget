@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hearthside Budget — savings goals</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="goals">
+<header class="site-header">
+  <div class="header-in">
+    <span class="brand-name">Hearthside <span class="brand-mark">Budget</span></span>
+    <span class="brand-tag">The Herrera family — Maya &amp; Tom, two kids (7 and 4)</span>
+  </div>
+  <nav class="site-nav">
+    <a href="index.html">Dashboard</a>
+    <a href="planner.html">Planner</a>
+    <a href="transactions.html">Ledger</a>
+    <a href="bills.html">Bills</a>
+    <a href="goals.html" class="here">Goals</a>
+  </nav>
+</header>
+
+<main class="wrap">
+  <h1 class="page-title">Savings goals</h1>
+  <p class="page-sub">Four pots, each with a date it is needed by. The monthly figure under each goal is what it takes from here — it is worked out from the target date, not guessed.</p>
+
+  <section class="panel">
+    <h2>Where the savings go</h2>
+    <p class="panel-sub">The $550 monthly transfer is split across these pots. The emergency fund comes first until it is full.</p>
+    <div id="goal-list"></div>
+  </section>
+
+  <section class="panel">
+    <h2>What would it take?</h2>
+    <p class="panel-sub">Try your own goal: a target amount, what you already have, and how many months you can give it.</p>
+    <form id="calc-form">
+      <div class="form-grid">
+        <div>
+          <label for="calc-target">Target ($)</label>
+          <input type="number" id="calc-target" min="0" step="50" value="5000">
+        </div>
+        <div>
+          <label for="calc-saved">Already saved ($)</label>
+          <input type="number" id="calc-saved" min="0" step="50" value="1200">
+        </div>
+        <div>
+          <label for="calc-months">Months to save</label>
+          <input type="number" id="calc-months" min="1" step="1" value="10">
+        </div>
+        <div>
+          <label>Monthly amount</label>
+          <div id="calc-result" style="font-size:17px;padding-top:2px">–</div>
+        </div>
+      </div>
+    </form>
+  </section>
+</main>
+
+<footer class="site-footer">
+  Hearthside Budget is the Herrera family's own notebook for their money: one month, one plan, every figure from the same ledger. Amounts in US dollars.
+</footer>
+
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
