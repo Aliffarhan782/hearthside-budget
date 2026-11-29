@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hearthside Budget — November ledger</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="ledger">
+<header class="site-header">
+  <div class="header-in">
+    <span class="brand-name">Hearthside <span class="brand-mark">Budget</span></span>
+    <span class="brand-tag">The Herrera family — Maya &amp; Tom, two kids (7 and 4)</span>
+  </div>
+  <nav class="site-nav">
+    <a href="index.html">Dashboard</a>
+    <a href="planner.html">Planner</a>
+    <a href="transactions.html" class="here">Ledger</a>
+    <a href="bills.html">Bills</a>
+    <a href="goals.html">Goals</a>
+  </nav>
+</header>
+
+<main class="wrap">
+  <h1 class="page-title">November ledger</h1>
+  <p class="page-sub">Everything that left the accounts in November 2026, newest first. Filter by category, or add something we missed — the month total updates at once.</p>
+
+  <section class="panel">
+    <h2>Add a transaction</h2>
+    <p class="panel-sub">Bought something that is not here yet? Put it in and the totals keep up.</p>
+    <form id="tx-form">
+      <div class="form-grid">
+        <div>
+          <label for="tx-payee">Payee</label>
+          <input type="text" id="tx-payee" placeholder="e.g. Corner Bakery" required>
+        </div>
+        <div>
+          <label for="tx-cat">Category</label>
+          <select id="tx-cat"></select>
+        </div>
+        <div>
+          <label for="tx-amount">Amount ($)</label>
+          <input type="number" id="tx-amount" min="1" step="1" placeholder="0" required>
+        </div>
+        <div>
+          <button type="submit">Add to ledger</button>
+        </div>
+      </div>
+    </form>
+  </section>
+
+  <section class="panel">
+    <h2>All transactions</h2>
+    <p class="panel-sub"><span id="tx-count">–</span> · November total: <strong id="tx-total">–</strong></p>
+    <div style="max-width:320px;margin-bottom:12px">
+      <label for="tx-filter">Show category</label>
+      <select id="tx-filter"></select>
+    </div>
+    <table>
+      <thead>
+        <tr><th>Date</th><th>Payee</th><th>Category</th><th class="num">Amount</th></tr>
+      </thead>
+      <tbody id="tx-rows"></tbody>
+    </table>
+  </section>
+</main>
+
+<footer class="site-footer">
+  Hearthside Budget is the Herrera family's own notebook for their money: one month, one plan, every figure from the same ledger. Amounts in US dollars.
+</footer>
+
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

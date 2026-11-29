@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hearthside Budget — bills &amp; subscriptions</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="bills">
+<header class="site-header">
+  <div class="header-in">
+    <span class="brand-name">Hearthside <span class="brand-mark">Budget</span></span>
+    <span class="brand-tag">The Herrera family — Maya &amp; Tom, two kids (7 and 4)</span>
+  </div>
+  <nav class="site-nav">
+    <a href="index.html">Dashboard</a>
+    <a href="planner.html">Planner</a>
+    <a href="transactions.html">Ledger</a>
+    <a href="bills.html" class="here">Bills</a>
+    <a href="goals.html">Goals</a>
+  </nav>
+</header>
+
+<main class="wrap">
+  <h1 class="page-title">Bills &amp; subscriptions</h1>
+  <p class="page-sub">Every recurring payment, when it lands and what it adds up to. The car loan finishes in March 2028 — that $389 a month then moves to the car fund.</p>
+
+  <section class="stat-grid" aria-label="Bills totals">
+    <div class="stat">
+      <div class="stat-label">Monthly bills</div>
+      <div class="stat-num" id="bill-monthly">–</div>
+      <div class="stat-note" id="bill-monthly-note">–</div>
+    </div>
+    <div class="stat">
+      <div class="stat-label">A full year of bills</div>
+      <div class="stat-num" id="bill-yearly">–</div>
+      <div class="stat-note" id="bill-yearly-note">–</div>
+    </div>
+    <div class="stat">
+      <div class="stat-label">Monthly equivalent</div>
+      <div class="stat-num" id="bill-month-equiv">–</div>
+      <div class="stat-note">the year's bills spread evenly</div>
+    </div>
+    <div class="stat">
+      <div class="stat-label">Biggest single bill</div>
+      <div class="stat-num">$1,850</div>
+      <div class="stat-note">rent, due on the 1st</div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>Every recurring payment</h2>
+    <p class="panel-sub">Rows lit in gold are due in the next three days of a month. The yearly column is what each line really costs.</p>
+    <table>
+      <thead>
+        <tr><th>Bill</th><th>Due</th><th class="hide-phone">Frequency</th><th class="num">Amount</th><th class="num">Per year</th></tr>
+      </thead>
+      <tbody id="bill-rows"></tbody>
+    </table>
+  </section>
+
+  <section class="panel">
+    <h2>Subscriptions worth a second look</h2>
+    <p class="panel-sub">Three small ones renew in December. Melody Music ($11) is used daily and stays. PineCloud storage ($3) holds the family photos and stays. Streamly ($32) is the question — we watched it twice in November. Cancelling it would cover the dining overage twice over.</p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  Hearthside Budget is the Herrera family's own notebook for their money: one month, one plan, every figure from the same ledger. Amounts in US dollars.
+</footer>
+
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

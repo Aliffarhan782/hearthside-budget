@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hearthside Budget — November 2026 dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="dashboard">
+<header class="site-header">
+  <div class="header-in">
+    <span class="brand-name">Hearthside <span class="brand-mark">Budget</span></span>
+    <span class="brand-tag">The Herrera family — Maya &amp; Tom, two kids (7 and 4)</span>
+  </div>
+  <nav class="site-nav">
+    <a href="index.html" class="here">Dashboard</a>
+    <a href="planner.html">Planner</a>
+    <a href="transactions.html">Ledger</a>
+    <a href="bills.html">Bills</a>
+    <a href="goals.html">Goals</a>
+  </nav>
+</header>
+
+<main class="wrap">
+  <h1 class="page-title">November 2026, at a glance</h1>
+  <p class="page-sub">Day 29 of the month. Rent, preschool and the savings transfer are all paid; one category ran over.</p>
+
+  <section class="stat-grid" aria-label="Month summary">
+    <div class="stat">
+      <div class="stat-label">Income</div>
+      <div class="stat-num" id="stat-income">–</div>
+      <div class="stat-note" id="stat-income-note">–</div>
+    </div>
+    <div class="stat">
+      <div class="stat-label">Spent so far</div>
+      <div class="stat-num" id="stat-spent">–</div>
+      <div class="stat-note" id="stat-spent-note">–</div>
+    </div>
+    <div class="stat">
+      <div class="stat-label">Left in the plan</div>
+      <div class="stat-num good" id="stat-left">–</div>
+      <div class="stat-note" id="stat-left-note">–</div>
+    </div>
+    <div class="stat">
+      <div class="stat-label">Savings rate</div>
+      <div class="stat-num good" id="stat-rate">–</div>
+      <div class="stat-note" id="stat-rate-note">–</div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>Category budgets</h2>
+    <p class="panel-sub">Spent against each monthly limit. Dining out is the one to watch — it passed its limit on the 28th.</p>
+    <div id="dash-categories"></div>
+  </section>
+
+  <section class="panel">
+    <h2>Six months of cash flow</h2>
+    <p class="panel-sub">Take-home income against everything that went out, June to November. November is still open.</p>
+    <div id="dash-chart"></div>
+    <div class="legend">
+      <span><span class="swatch income"></span>Income</span>
+      <span><span class="swatch spent"></span>Spent</span>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>December, already shaping up</h2>
+    <p class="panel-sub" style="margin-bottom:0">The planner is set for December with the same limits, two changes: dining out drops to $260 after November's overage, and the $250 left unallocated becomes the holiday buffer. The Pine Hollow cabin weekend is paid for from the travel pot — its deposit is in November's ledger.</p>
+  </section>
+
+  <div class="two-col section-gap">
+    <section class="panel">
+      <h2>Coming up</h2>
+      <p class="panel-sub">The next bills to leave the joint account. <a href="bills.html">All bills &amp; subscriptions</a></p>
+      <ul class="bill-list" id="dash-bills"></ul>
+    </section>
+    <section class="panel">
+      <h2>Latest spending</h2>
+      <p class="panel-sub">The six most recent entries. <a href="transactions.html">Full November ledger</a></p>
+      <ul class="tx-list" id="dash-recent"></ul>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  Hearthside Budget is the Herrera family's own notebook for their money: one month, one plan, every figure from the same ledger. Amounts in US dollars.
+</footer>
+
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

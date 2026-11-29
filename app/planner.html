@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hearthside Budget — monthly planner</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="planner">
+<header class="site-header">
+  <div class="header-in">
+    <span class="brand-name">Hearthside <span class="brand-mark">Budget</span></span>
+    <span class="brand-tag">The Herrera family — Maya &amp; Tom, two kids (7 and 4)</span>
+  </div>
+  <nav class="site-nav">
+    <a href="index.html">Dashboard</a>
+    <a href="planner.html" class="here">Planner</a>
+    <a href="transactions.html">Ledger</a>
+    <a href="bills.html">Bills</a>
+    <a href="goals.html">Goals</a>
+  </nav>
+</header>
+
+<main class="wrap">
+  <h1 class="page-title">Plan the month</h1>
+  <p class="page-sub">Drag a slider or type a new limit for any category. The totals and the 50/30/20 check update as you type — nothing is saved, so experiment freely.</p>
+
+  <section class="stat-grid" aria-label="Plan totals">
+    <div class="stat">
+      <div class="stat-label">Take-home income</div>
+      <div class="stat-num">$6,850</div>
+      <div class="stat-note">Maya + Tom, after tax</div>
+    </div>
+    <div class="stat">
+      <div class="stat-label">Planned</div>
+      <div class="stat-num" id="plan-total">–</div>
+      <div class="stat-note">across all categories below</div>
+    </div>
+    <div class="stat">
+      <div class="stat-label">Unallocated</div>
+      <div class="stat-num good" id="plan-unallocated">–</div>
+      <div class="stat-note">buffer for surprises</div>
+    </div>
+    <div class="stat">
+      <div class="stat-label">Spent in November</div>
+      <div class="stat-num">$6,037</div>
+      <div class="stat-note">shown beside each category</div>
+    </div>
+  </section>
+
+  <div class="two-col">
+    <section class="panel">
+      <h2>Monthly limits</h2>
+      <p class="panel-sub">November's actual spending sits under each name, so you can plan December with real numbers.</p>
+      <div id="plan-rows"></div>
+    </section>
+
+    <section class="panel">
+      <h2>The 50/30/20 check</h2>
+      <p class="panel-sub">A common rule of thumb: about 50% of take-home pay on needs, 30% on wants, 20% to savings. Unallocated money counts toward savings here.</p>
+      <div class="check-row"><span>Needs — guide $3,425 (50%)</span><span class="big" id="check-needs">–</span></div>
+      <div class="check-row"><span></span><span id="check-needs-delta">–</span></div>
+      <div class="check-row"><span>Wants — guide $2,055 (30%)</span><span class="big" id="check-wants">–</span></div>
+      <div class="check-row"><span></span><span id="check-wants-delta">–</span></div>
+      <div class="check-row"><span>Savings — guide $1,370 (20%)</span><span class="big" id="check-savings">–</span></div>
+      <div class="check-row"><span></span><span id="check-savings-delta">–</span></div>
+      <p class="panel-sub" style="margin-top:14px">Our needs run high while both kids are small — rent and preschool alone are $2,370. The plan protects the savings transfer first and lets wants flex instead.</p>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  Hearthside Budget is the Herrera family's own notebook for their money: one month, one plan, every figure from the same ledger. Amounts in US dollars.
+</footer>
+
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
